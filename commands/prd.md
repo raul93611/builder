@@ -98,7 +98,7 @@ A complete product requirements document including:
 - **Decisions** — every choice the user made between options, plus every "you decide" call, as plain-English bullets with one line of reasoning. Example: `Auth: email + password — chose over social login because user wants to ship fast.`
 
 ### CLAUDE.md
-A technical context file for future Claude sessions. **Keep it lean from day one** — this file loads into context at the start of every future session, so its size costs performance on every request. Target **under ~200 lines / ~12k characters**, and favour short high-signal bullets over prose. Include:
+A technical context file for future Claude sessions. **Keep it lean from day one** — this file loads into context at the start of every future session, so its size costs performance on every request. Target **under 200 lines**, and favour short high-signal bullets over prose. Include:
 - What this app is (2-3 sentences)
 - Stack — "global Default Stack" plus any deviations (the build follows the global file unless this one says otherwise)
 - Project structure (to be filled after scaffolding — a concise tree, not a full file listing)
