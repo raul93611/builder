@@ -67,7 +67,7 @@ After writing all tests:
 
 1. Update `CLAUDE.md`:
    - Add or refresh a `## Test Coverage` section listing which flows are covered by E2E tests — a compact bullet list, one line per flow. If the section already exists, rewrite it in place rather than appending a second copy.
-   - `CLAUDE.md` loads into every session, so keep it lean — target the whole file under ~200 lines / ~12k characters. If it's already over, condense it (or run `/tidy`) instead of growing it.
+   - `CLAUDE.md` loads into every session, so keep it lean — target the whole file under 200 lines. If it's already over, run `/tidy` instead of growing it — making room may delete, merge or move a lesson, but never reword one to save space.
 
 2. Report to the user:
    - How many tests were written and how many passed

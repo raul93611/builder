@@ -131,11 +131,11 @@ Then run the full test suite **once**. If anything fails, fix it and re-run only
 
 ## When Build is Complete
 
-1. Update `CLAUDE.md` — and keep it lean. It loads into context at the start of every future session, so its size costs performance on every request. Target **under ~200 lines / ~12k characters**.
+1. Update `CLAUDE.md` — and keep it lean. It loads into context at the start of every future session, so its size costs performance on every request. Target **under 200 lines**.
    - Fill in or update the project structure — a concise tree, not an exhaustive file listing.
    - Update feature inventory — mark all built features as `built`, one line each, no essay.
    - Add only implementation notes that aren't obvious from the code: non-obvious decisions, gotchas, active constraints. Skip anything a developer would learn just by reading the file it describes.
-   - If `CLAUDE.md` is already over target when you open it (common on long-running projects), consolidate it back under target as part of this step — merge stale notes, drop detail for code that now speaks for itself — or run `/tidy` first. Never leave it bigger than you found it without a reason.
+   - If `CLAUDE.md` is already over target when you open it (common on long-running projects), consolidate it back under target as part of this step — merge stale notes, drop detail for code that now speaks for itself — or run `/tidy` first. A lesson may be deleted, merged or moved, but never reworded to save space. Never leave it bigger than you found it without a reason.
 
 2. `DEPLOYMENT.md` — **First build only:** generate it with production setup instructions: environment variables (reference `.env.example`, including the pooler split from the global Local Dev section), database migrations against Supabase (`prisma migrate deploy`) and seeding if applicable, any third-party services to configure in prod, and a health check URL. Otherwise update it only if this build added an env variable, a service, or a deploy step.
 
